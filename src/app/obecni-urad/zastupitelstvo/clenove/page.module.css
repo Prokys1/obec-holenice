@@ -1,0 +1,4 @@
+.mrizka { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+
+.tri { grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+@media (min-width: 761px) { .dva { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

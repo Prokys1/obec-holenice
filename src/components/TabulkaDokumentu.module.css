@@ -1,0 +1,28 @@
+.obalTabulky { overflow: hidden; container-type: inline-size; }
+.tabulka, .tabulka tbody, .tabulka tr, .tabulka td { display: block; }
+.tabulka { width: 100%; border-collapse: collapse; }
+.tabulka thead { display: none; }
+.tabulka tr { padding: 16px; border-top: 1px solid var(--nebeska); }
+.tabulka tr:first-child { border-top: 0; }
+.tabulka th, .tabulka td { text-align: left; vertical-align: middle; font-size: var(--maly); }
+.tabulka td { padding: 4px 0; }
+.tabulka th { padding: 16px 20px; background: var(--nebeska); font-weight: 500; white-space: nowrap; }
+.razeni { display: inline-flex; align-items: center; gap: 4px; }
+.tabulka tbody tr:nth-child(even) { background: var(--svetle-seda); }
+.tabulka td[data-popisek]::before { content: attr(data-popisek) ': '; font-weight: 500; }
+.tabulka .nazev { padding-bottom: 8px; font-size: var(--tlacitko); font-weight: 500; }
+.tabulka .nazev svg, .tabulka .nazev :global(.stitek-nove) { vertical-align: middle; margin-right: 8px; }
+.stahnout { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.stahnout:hover { text-decoration: underline; }
+.zadnyVysledek { margin: 0; padding: 20px; }
+
+@container (min-width: 860px) {
+  .tabulka { display: table; }
+  .tabulka thead { display: table-header-group; }
+  .tabulka tbody { display: table-row-group; }
+  .tabulka tr { display: table-row; padding: 0; border-top: 0; }
+  .tabulka td { display: table-cell; padding: 16px 20px; }
+  .tabulka td[data-popisek] { white-space: nowrap; }
+  .tabulka td[data-popisek]::before { content: none; }
+  .tabulka .nazev { padding-bottom: 16px; }
+}

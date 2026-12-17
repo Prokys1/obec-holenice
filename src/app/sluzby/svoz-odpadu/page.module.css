@@ -1,0 +1,9 @@
+.nejblizsi { display: flex; align-items: center; gap: 24px; padding: 24px; border-radius: var(--r-velky); background: var(--nocni-modra); color: var(--bila); }
+.nejblizsi h2 { margin: 0 0 4px; color: var(--bila); font-size: var(--h3); }
+.nejblizsi p { margin: 0; }
+.datum { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 80px; height: 80px; border-radius: var(--r-stredni); background: var(--bila); color: var(--nocni-modra); }
+.den { font-size: 32px; font-weight: 700; line-height: 1.1; }
+.mesic { font-size: var(--maly); font-weight: 500; }
+.druh { display: flex; align-items: center; gap: 16px; padding: 20px; max-width: 420px; }
+.druh h3 { margin: 0 0 4px; font-size: 20px; }
+.druh p { margin: 0; font-size: var(--maly); }

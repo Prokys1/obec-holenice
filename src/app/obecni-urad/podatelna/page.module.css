@@ -1,0 +1,2 @@
+.sekce { display: flex; flex-direction: column; gap: 16px; }
+.sekce h2, .sekce > p { margin: 0; }

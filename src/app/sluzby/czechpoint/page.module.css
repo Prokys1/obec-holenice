@@ -1,0 +1,10 @@
+.horni { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.logo { display: flex; align-items: center; justify-content: center; padding: 24px; }
+.logo img { width: 100%; max-width: 220px; height: auto; }
+.kde { display: flex; flex-direction: column; gap: 12px; padding: 24px; }
+.kde h2 { margin: 0 0 4px; font-size: var(--h3); }
+.kde p { display: flex; align-items: center; gap: 12px; margin: 0; font-weight: 500; }
+.kde svg { flex: none; color: var(--syta-modra); }
+.poznamka { margin: 0; }
+
+@media (min-width: 761px) { .horni { grid-template-columns: 280px minmax(0, 1fr); } }

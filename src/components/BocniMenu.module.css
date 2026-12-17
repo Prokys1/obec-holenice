@@ -1,0 +1,12 @@
+.bocniMenu { padding: 8px 0; overflow: hidden; }
+.nadpis { margin: 0; padding: 12px 20px; font-size: 20px; font-weight: 700; }
+.polozka {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 12px 20px; border-left: 4px solid transparent;
+  color: var(--syta-modra); font-size: var(--tlacitko); text-decoration: none;
+}
+.polozka:hover { background: var(--svetle-seda); color: var(--nocni-modra); }
+.polozka.otevrena { color: var(--nocni-modra); font-weight: 500; }
+.polozka.aktivni { background: var(--nebeska); border-left-color: var(--syta-modra); color: var(--nocni-modra); font-weight: 500; }
+.polozka.vnorena { padding-left: 40px; font-size: var(--maly); }
+.polozka svg { flex: none; }

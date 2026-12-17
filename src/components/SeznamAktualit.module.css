@@ -1,0 +1,14 @@
+.ovladani { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.kategorie { display: flex; flex-wrap: wrap; gap: 12px; }
+.stitekFiltr {
+  min-height: 42px; padding: 8px 16px; border: 1px solid var(--nebeska); border-radius: 20px;
+  background: var(--bila); color: var(--nocni-modra); font: 500 var(--maly)/1.5 var(--pismo); cursor: pointer;
+}
+.stitekFiltr:hover { border-color: var(--syta-modra); }
+.stitekFiltr[aria-pressed='true'] { background: var(--nocni-modra); border-color: var(--nocni-modra); color: var(--bila); }
+.filtry { flex: 1 1 420px; }
+.filtry form { justify-content: flex-end; }
+.razeni { display: flex; align-items: center; gap: 8px; margin: -12px 0 0; font-size: 14px; }
+.karty { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; }
+.prazdne { margin: 0; padding: 20px; }
+

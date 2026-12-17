@@ -1,0 +1,14 @@
+.filtry { display: flex; flex-wrap: wrap; gap: 16px; }
+.poleObal { position: relative; }
+.kategorie { flex: 1 1 100%; }
+.rok { flex: 1 1 140px; }
+.hledat { flex: 1 1 260px; }
+.hledat input { padding-right: 48px; }
+.hledat svg { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.filtry :global(.tlacitko) { flex: 1 1 100%; }
+
+@media (min-width: 761px) {
+  .kategorie { flex: 0 0 240px; }
+  .rok { flex: 0 0 170px; }
+  .filtry :global(.tlacitko) { flex: none; }
+}

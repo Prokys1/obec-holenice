@@ -1,0 +1,10 @@
+.kartaAktuality { position: relative; display: flex; flex-direction: column; overflow: hidden; height: 100%; }
+.kartaAktuality:hover { border-color: var(--syta-modra); }
+.kartaAktuality > img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
+.text { display: flex; flex-direction: column; gap: 12px; padding: 20px; flex: 1; }
+.text p { margin: 0; }
+.nazev { margin: 0; font-size: var(--h3); }
+.nazev a { color: var(--nocni-modra); text-decoration: none; }
+.nazev a::after { content: ''; position: absolute; inset: 0; }
+.kartaAktuality:hover .nazev a { text-decoration: underline; }
+.perex { font-size: var(--tlacitko); flex: 1; }

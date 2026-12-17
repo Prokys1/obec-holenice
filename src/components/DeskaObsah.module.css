@@ -1,0 +1,13 @@
+.zalozky { display: flex; border-bottom: 1px solid var(--nebeska); }
+.zalozky a {
+  display: inline-flex; flex: 1; justify-content: center; align-items: center; gap: 8px; padding: 12px 8px; margin-bottom: -1px;
+  border-bottom: 2px solid transparent; color: var(--nocni-modra); font-size: var(--maly); font-weight: 500; text-decoration: none; white-space: nowrap;
+}
+.zalozky a:hover { background: var(--svetle-seda); }
+.zalozky a.aktivni { border-bottom-color: var(--syta-modra); color: var(--syta-modra); }
+.prazdne { margin: 0; padding: 20px; }
+.doArchivu { align-self: flex-start; }
+
+@media (min-width: 761px) {
+  .zalozky a { flex: none; justify-content: flex-start; padding: 12px 24px; font-size: var(--tlacitko); }
+}

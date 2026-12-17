@@ -1,0 +1,4 @@
+.podpora { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 8px 12px; border-radius: var(--r-stredni); background: var(--svetle-seda); font-size: 14px; font-weight: 500; }
+.podpora img { width: 92px; height: 40px; object-fit: contain; border-radius: var(--r-maly); flex: none; }
+.podpora.siroky { align-self: flex-start; gap: 16px; padding: 12px 16px; border-radius: var(--r-velky); font-size: var(--maly); }
+.podpora span { flex: 1 1 120px; min-width: 0; }

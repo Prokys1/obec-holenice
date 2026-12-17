@@ -1,0 +1,7 @@
+.soubor { display: flex; align-items: center; gap: 16px; padding: 16px 20px; color: var(--nocni-modra); text-decoration: none; }
+.soubor:hover { border-color: var(--syta-modra); }
+.soubor:hover .nazev { text-decoration: underline; }
+.text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.nazev { font-size: var(--tlacitko); font-weight: 500; }
+.popis { font-size: 14px; }
+.stahnout { flex: none; color: var(--syta-modra); }

@@ -1,0 +1,20 @@
+.horni { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.urad { display: flex; flex-direction: column; gap: 20px; padding: 28px; }
+.urad h2 { margin: 0; font-size: var(--h3); }
+.urad dl { margin: 0; display: flex; flex-direction: column; gap: 16px; }
+.urad dt { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.urad dt svg { color: var(--syta-modra); }
+.urad dd { margin: 0 0 0 34px; font-size: var(--text); font-weight: 500; overflow-wrap: anywhere; }
+.urad dd a { color: var(--nocni-modra); }
+.hodiny { padding: 16px 20px; border-radius: var(--r-stredni); background: var(--nebeska); }
+.hodiny h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; font-size: 20px; }
+.hodiny p { display: flex; justify-content: space-between; margin: 0; font-weight: 500; }
+.mapa { display: block; border-radius: var(--r-velky); overflow: hidden; border: 1px solid var(--nebeska); }
+.mapa img { width: 100%; height: 100%; object-fit: cover; }
+.nadpisLide { margin-bottom: 20px; }
+.osoby { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+
+@media (min-width: 1001px) {
+  .horni { grid-template-columns: minmax(0, 648fr) minmax(0, 520fr); }
+  .osoby { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

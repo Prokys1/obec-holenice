@@ -1,0 +1,22 @@
+.paticka { background: var(--nocni-modra); color: var(--bila); padding: 24px 0; }
+.sloupce { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.paticka h2 { font-size: 20px; margin: 0 0 12px; }
+.paticka p { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font-size: 16px; }
+.paticka p svg { flex: none; }
+.paticka a { color: var(--bila); }
+.paticka a:hover { color: var(--nebeska); }
+.spodniRadek {
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid var(--bila); margin-top: 16px; padding-top: 16px; font-size: 14px;
+}
+.paticka .admin {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px;
+  border: 1px solid var(--bila); border-radius: var(--r-maly); font-weight: 500; text-decoration: none;
+}
+.paticka .admin:hover { background: var(--bila); color: var(--nocni-modra); }
+
+@media (min-width: 761px) {
+  .paticka { padding: 40px 0; }
+  .sloupce { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+}
+@media (min-width: 1001px) { .sloupce { grid-template-columns: repeat(4, 1fr); } }

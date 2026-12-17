@@ -1,0 +1,88 @@
+.hlavicka { display: flex; flex-direction: column; background: var(--bila); }
+.hlavicka > * { width: 100%; }
+
+.horniLista {
+  order: 0; display: flex; align-items: center; justify-content: space-between;
+  padding-top: 10px; padding-bottom: 10px;
+}
+.znakNazev { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--nocni-modra); }
+.znakNazev img { width: 30px; height: 35px; object-fit: contain; }
+.znakNazev strong { display: block; font-size: 18px; line-height: 1.2; }
+.znakNazev small { display: none; font-size: 14px; }
+
+.hledani { display: flex; align-items: center; border: 1px solid var(--nocni-modra); border-radius: var(--r-stredni); background: var(--bila); }
+.hledani input { flex: 1; min-width: 0; border: 0; background: none; padding: 12px 0 12px 16px; font: inherit; font-size: 16px; color: var(--nocni-modra); }
+.hledani input::placeholder { color: var(--nocni-modra); opacity: 1; }
+.hledani input:focus-visible { outline: none; }
+.hledani:focus-within { outline: 3px solid var(--syta-modra); outline-offset: 2px; }
+.hledani button { display: flex; border: 0; background: none; padding: 12px 16px; color: var(--nocni-modra); cursor: pointer; }
+.hledaniPc { display: none; width: 300px; }
+.hledaniMobil { display: flex; margin-bottom: 16px; }
+
+.mobilTlacitka { display: flex; gap: 8px; }
+.mtl {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  width: 48px; height: 48px; border: 0; border-radius: var(--r-stredni); cursor: pointer;
+  font: inherit; font-size: 11px; font-weight: 500;
+}
+.mtlHledat { background: none; color: var(--nocni-modra); }
+.mtlMenu { background: var(--syta-modra); color: var(--bila); }
+.menuOtevrene .mtlHledat { display: none; }
+
+.navigace { order: 2; display: none; background: var(--bila); padding: 16px var(--okraj) 24px; }
+.menuOtevrene .navigace { display: block; }
+.menu { list-style: none; margin: 0 auto; padding: 0; display: block; }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.sekce { position: relative; border-bottom: 1px solid var(--nebeska); }
+.sekceTlacitko, .sekceOdkaz {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; height: 50px; padding: 0 12px;
+  font: inherit; font-size: 17px; font-weight: 500; color: var(--nocni-modra);
+  background: none; border: 0; cursor: pointer; text-decoration: none;
+}
+.sekceTlacitko svg { transition: transform .15s; }
+.sekceTlacitko[aria-expanded='true'] svg { transform: rotate(180deg); }
+.sekceTlacitko[aria-expanded='true'] { background: var(--nebeska); color: var(--nocni-modra); }
+
+.podmenu { display: none; background: var(--bila); border-left: 4px solid var(--syta-modra); padding: 4px 0; }
+.podmenu.otevrene { display: block; }
+.podmenu a { display: block; padding: 10px 24px; font-size: 16px; color: var(--syta-modra); text-decoration: none; }
+.podmenu a:hover, .podmenu a[aria-current='page'] { background: var(--nebeska); }
+.podmenu a.druhaUroven { padding-left: 44px; font-size: 15px; }
+
+.pruh { order: 1; height: 4px; background: var(--cihlova); }
+
+@media (min-width: 761px) {
+  .hlavicka { display: block; }
+  .horniLista { padding-top: 16px; padding-bottom: 16px; }
+  .znakNazev { gap: 16px; }
+  .znakNazev img { width: 44px; height: 51px; }
+  .znakNazev strong { font-size: 24px; }
+  .znakNazev small { display: block; }
+  .hledaniPc { display: flex; }
+  .hledaniMobil, .mobilTlacitka { display: none; }
+
+  .navigace { display: block; background: var(--syta-modra); padding: 0; }
+  .menu { display: flex; padding: 0 var(--okraj); }
+  .sekce { border-bottom: 0; }
+  .sekceTlacitko, .sekceOdkaz {
+    width: auto; justify-content: flex-start; height: 58px; padding: 0 20px;
+    font-size: var(--tlacitko); color: var(--bila);
+  }
+  .sekceTlacitko:hover, .sekceOdkaz:hover, .sekceTlacitko[aria-expanded='true'] { background: var(--nocni-modra); color: var(--bila); }
+  .aktivni > .sekceTlacitko, .aktivni > .sekceOdkaz { background: var(--nocni-modra); }
+  .sekceTlacitko:focus-visible, .sekceOdkaz:focus-visible { outline-color: var(--bila); outline-offset: -3px; }
+
+  .podmenu {
+    position: absolute; top: calc(100% + 4px); left: 0; z-index: 20; min-width: 300px;
+    background: var(--bila); border: 1px solid var(--nebeska); border-radius: 0 0 var(--r-velky) var(--r-velky);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08); padding: 8px 0;
+  }
+  .podmenu a { padding: 10px 20px; font-size: var(--tlacitko); color: var(--nocni-modra); }
+  .podmenu a.druhaUroven { padding-left: 40px; font-size: var(--maly); }
+}
+
+@media (min-width: 761px) and (hover: hover) {
+  .sekce:hover > .podmenu { display: block; }
+  .sekce:hover > .sekceTlacitko { background: var(--nocni-modra); }
+  .podmenu::before { content: ''; position: absolute; left: 0; right: 0; top: -5px; height: 5px; }
+}

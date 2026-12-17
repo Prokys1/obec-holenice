@@ -1,0 +1,25 @@
+.meta { display: flex; align-items: center; gap: 12px; margin: 0; }
+.kategorie { padding: 4px 12px; border-radius: var(--r-maly); background: var(--nebeska); font-size: 14px; font-weight: 500; }
+
+.dalsi { padding: 20px; }
+.dalsi h2 { margin: 0 0 4px; font-size: var(--h3); }
+.dalsi li { display: flex; flex-direction: column; gap: 4px; padding: 12px 0; font-size: 14px; }
+.dalsi li + li { border-top: 1px solid var(--nebeska); }
+.dalsi a { font-size: var(--tlacitko); font-weight: 500; text-decoration: none; }
+.dalsi a:hover { text-decoration: underline; }
+
+.clanek { display: flex; flex-direction: column; gap: 24px; }
+.clanek p { margin: 0; }
+.clanek .perex { font-size: 18px; font-weight: 500; }
+.clanek figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.clanek figure img { width: 100%; max-height: 450px; object-fit: cover; }
+.clanek figcaption { font-size: 14px; }
+.clanek h2 { font-size: 24px; margin-bottom: 16px; }
+.galerie { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.galerie img { width: 100%; aspect-ratio: 283 / 160; object-fit: cover; border-radius: var(--r-velky); }
+.akce { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (min-width: 761px) {
+  .galerie { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .clanek .perex { font-size: 20px; }
+}

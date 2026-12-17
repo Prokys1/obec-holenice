@@ -1,0 +1,9 @@
+.osoba { display: flex; align-items: center; gap: 16px; padding: 20px; }
+.foto { width: 60px; height: 60px; }
+.text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.text p { margin: 0; }
+.funkce { color: var(--syta-modra); font-size: var(--maly); font-weight: 500; }
+.jmeno { margin: 0; font-size: 20px; }
+.kontakt { font-size: var(--maly); overflow-wrap: anywhere; }
+.kontakt a { color: var(--nocni-modra); text-decoration: none; }
+.kontakt a:hover { text-decoration: underline; }

@@ -1,0 +1,12 @@
+.alba { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; }
+.album { position: relative; overflow: hidden; }
+.album:hover { border-color: var(--syta-modra); }
+.album img { width: 100%; height: 180px; object-fit: cover; }
+.text { display: flex; flex-direction: column; gap: 8px; padding: 16px 20px 20px; }
+.text p { margin: 0; }
+.text h2 { margin: 0; font-size: 20px; }
+.text h2 a { color: var(--nocni-modra); text-decoration: none; }
+.text h2 a::after { content: ''; position: absolute; inset: 0; }
+.album:hover h2 a { text-decoration: underline; }
+.prazdne { margin: 0; padding: 20px; }
+

@@ -1,0 +1,9 @@
+.tabulkaUdaju { margin: 0; overflow: hidden; }
+.radek { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 16px 20px; }
+.radek:nth-child(even) { background: var(--svetle-seda); }
+.radek dt { font-size: var(--tlacitko); font-weight: 500; }
+.radek dd { margin: 0; font-size: var(--text); overflow-wrap: anywhere; }
+
+@media (min-width: 761px) {
+  .radek { grid-template-columns: var(--sirka-popisu) minmax(0, 1fr); gap: 24px; }
+}

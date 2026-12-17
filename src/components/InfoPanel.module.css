@@ -1,0 +1,4 @@
+.infoPanel { display: flex; align-items: flex-start; gap: 16px; padding: 20px; border-radius: var(--r-velky); background: var(--nebeska); }
+.infoPanel svg { flex: none; margin-top: 2px; }
+.infoPanel p { margin: 0; font-size: var(--maly); overflow-wrap: anywhere; }
+.infoPanel .nadpis { font-size: 20px; font-weight: 700; }

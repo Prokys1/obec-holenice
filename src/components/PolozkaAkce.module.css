@@ -1,0 +1,10 @@
+.akce { display: flex; align-items: center; gap: 20px; padding: 16px 20px; }
+.datum {
+  flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 64px; height: 64px; border-radius: var(--r-stredni); background: var(--nocni-modra); color: var(--bila);
+}
+.probehla .datum { background: var(--nebeska); color: var(--nocni-modra); }
+.den { font-size: 24px; font-weight: 700; line-height: 1.2; }
+.mesic { font-size: 14px; font-weight: 500; }
+.text h3 { margin: 0 0 4px; font-size: 20px; }
+.text p { margin: 0; font-size: var(--maly); }

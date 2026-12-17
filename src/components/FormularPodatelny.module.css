@@ -1,0 +1,10 @@
+.formular { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 20px; }
+.poleFormulare { display: flex; flex-direction: column; gap: 8px; }
+.siroke { grid-column: 1 / -1; }
+.formular label { font-size: var(--maly); font-weight: 500; }
+.formular textarea { resize: vertical; }
+.odeslat { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.stav { margin: 0; font-size: var(--maly); font-weight: 500; }
+.stav.chyba { color: var(--cihlova); }
+
+@media (min-width: 761px) { .formular { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 24px; } }

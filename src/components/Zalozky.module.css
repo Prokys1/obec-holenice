@@ -1,0 +1,8 @@
+.zalozky { display: flex; border-bottom: 1px solid var(--nebeska); }
+.zalozky button {
+  flex: 1; padding: 12px; margin-bottom: -1px; border: 0; border-bottom: 2px solid transparent; background: none;
+  color: var(--nocni-modra); font: 500 var(--tlacitko)/1.5 var(--pismo); cursor: pointer;
+}
+.zalozky button:hover { background: var(--svetle-seda); }
+.zalozky button[aria-selected='true'] { border-bottom-color: var(--syta-modra); color: var(--syta-modra); }
+@media (min-width: 761px) { .zalozky button { flex: none; padding: 12px 24px; } }

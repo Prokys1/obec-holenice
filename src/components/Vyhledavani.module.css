@@ -1,0 +1,10 @@
+.hledani { display: flex; flex-direction: column; gap: 12px; }
+.hledani :global(.pole) { flex: 1; }
+.pocet { margin: 0; font-weight: 500; }
+.vysledky { display: flex; flex-direction: column; gap: 12px; }
+.vysledky a { display: flex; flex-direction: column; gap: 4px; padding: 16px 20px; color: var(--nocni-modra); text-decoration: none; }
+.vysledky a:hover { border-color: var(--syta-modra); }
+.druh { font-size: 14px; color: var(--syta-modra); font-weight: 500; }
+.nazev { font-size: var(--text); font-weight: 500; }
+
+@media (min-width: 761px) { .hledani { flex-direction: row; } }
